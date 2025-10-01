@@ -13,7 +13,6 @@ dist-ssr
 *.local
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -24,9 +23,6 @@ dist-ssr
 *.sw?
 
 # Environment files
-.env
-.env.local
-.env.development
-.env.production
 .env.testsrc/assets/sampleVid.mp4
 src/assets/sampleVid3.mp4
+config.bat
